@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Pesan - Anyaman Purun Banjarbaru - 2510020107</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Anyaman<span>Banjarbaru</span></a>
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <nav class="nav-kanan">
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="pesan.html">Cara Pesan</a></li>
+                <li><a href="kontak.html">Hubungi Tim Kami</a></li>
+            </ul>
+            <button id="toggleTema" class="btn-tema" aria-label="Ganti Tema" title="Ganti Mode Terang/Gelap">&#9790;</button>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+       <section>
+            <h2 class="judul-bagian">Formulir Pemesanan</h2>
+            <form class="form-pesan" id="formPesan" action="#" method="post">
+                <fieldset>
+                    <legend>Informasi & Data Pemesan</legend>
+                    <p>
+                        <label for="nama">Nama Lengkap:</label><br>
+                        <input type="text" id="nama" name="nama" placeholder="contoh: Jefri Nichol" required>
+                    </p>
+                    <p>
+                        <label for="WhatsApp">Nomor WhatsApp:</label><br>
+                        <input type="tel" id="WhatsApp" name="WhatsApp" placeholder="08xxxxxxxxxx" required>
+                    </p>
+                    <p>
+                        <label for="alamat">Alamat Pengantaran:</label><br>
+                        <textarea id="alamat" name="alamat" rows="3" cols="50" placeholder="Masukkan alamat lengkap Anda" required></textarea>
+                    </p>
+                    <p>
+                        <label for="email">Email (wajib diisi):</label><br>
+                        <input type="email" id="email" name="email" placeholder="contoh: jefri@example.com" required>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Detail Pesanan</legend>
+                    <p>
+                        <label for="produk">Pilih Produk:</label><br>
+                        <select id="produk" name="produk" required>
+                            <option value="0">-- Pilih Produk --</option>
+                            <option value="150000">Tas Anyaman Purun - Rp 150.000</option>
+                            <option value="120000">Keranjang Anyaman Purun - Rp 120.000</option>
+                            <option value="80000">Tikar Anyaman Purun - Rp 80.000</option>
+                            <option value="60000">Topi Anyaman Purun - Rp 60.000</option>
+                            <option value="50000">Dompet Anyaman Purun - Rp 50.000</option>
+                            <option value="75000">Hampers Anyaman Purun - Rp 75.000</option>
+                        </select>
+                    <p>
+                        <label for="jumlah">Jumlah Pesanan:</label><br>
+                        <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Masukkan jumlah pesanan" required>
+                    </p>
+                    <p>
+                        <label for="tanggal">Tanggal Pengantaran:</label><br>
+                        <input type="date" id="tanggal" name="tanggal" required> 
+                    </p>
+                    <p>
+                        Metode Pembayaran:<br>
+                        <input type="radio" id="cod" name="bayar" value="cod" checked>
+                        <label for="cod">Bayar di Tempat (COD)</label><br>
+                        <input type="radio" id="transfer" name="bayar" value="transfer">
+                        <label for="transfer">Transfer Bank</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="kartu" name="kartu">
+                        <label for="kartu">Tambah kartu ucapan (gratis)</label>
+                    </p>
+                </fieldset>
+
+                <p class="total">Total Bayar: <span id="total">Rp45.000</span></p>
+                <p id="pesanError" class="error"></p>
+
+                <p>
+                    <button type="submit">Kirim Pesanan</button>
+                    <button type="reset">Ulangi</button>
+                </p>
+            </form>
+
+            <div id="ringkasan" class="ringkasan"></div>
+       </section>
+    </main>
+
+    <footer class="footer">
+        <p>Jl. Adhyaksa NO. 2, Banjarmasin &middot; <a href="https://wa.me/6281234567890" target="_blank">WhatsApp: 0822-5074-6645</a> </p>
+        <p>&copy; 2026 Anyaman Khas Banjarbaru, Kalsel</p>
+    </footer>
+    <button id="btnKeAtas" class="btn-ke-atas" title="Kembali ke atas">&uarr; Ke Atas</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

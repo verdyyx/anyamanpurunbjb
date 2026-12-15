@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Hubungi Tim Kami - 2510020107</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Anyaman<span>Banjarbaru</span></a>
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <nav class="nav-kanan">
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="pesan.html">Cara Pesan</a></li>
+                <li><a href="kontak.html">Hubungi Tim Kami</a></li>
+            </ul>
+            <button id="toggleTema" class="btn-tema" aria-label="Ganti Tema" title="Ganti Mode Terang/Gelap">&#9790;</button>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section class="kontak-anyam" id="kontak-anyam">
+            <h2>KONTAK ANYAM</h2>
+             <form action="#" method="post">
+            <p>Instagram : <a href="www.instagram.com/verdyyyy.____">Verdyyyy.__</a></p>
+            <P>Email     : <a href="mailto:verdyy02@gmail.com">verdyy02@gmail.com</a></P>
+            <p>WhatsApp  : <a href="https://wa.me/6282250746645">082250746645</a></p>
+            </form>
+        </section>
+        <section id="lokasi-cabang">
+            <h2 class="judul-bagian">Lokasi &amp; Cabang</h2>
+            <form action="#" method="post">
+            <div class="tabel-produk">
+            <table>
+                <caption><strong>Daftar Cabang &amp; Jam Operasional Anyaman Khas Banjarbaru</strong></caption>
+                <thead>
+                <tr>
+                    <th>Nama Cabang</th>
+                    <th>Alamat</th>
+                    <th>Jam Buka</th>
+                    <th>Telepon</th>
+                </tr>
+                </thead>
+                <tbody>
+                <!-- Cabang 1 dan 2 memiliki jam buka yang sama (rowspan="2") -->
+                <tr>
+                    <td>Cabang Pusat Banjarbaru</td>
+                    <td>Jl. Ahmad Yani KM 33, Banjarbaru, Kalimantan Selatan</td>
+                    <td rowspan="2">Senin – Sabtu, 08.00 – 17.00 WITA</td>
+                    <td>(0511) 477-1234</td>
+                </tr>
+                <tr>
+                    <td>Cabang Kemuning</td>
+                    <td>Jl. Kemuning No. 18, Banjarbaru, Kalimantan Selatan</td>
+                    <td>(0511) 477-5678</td>
+                </tr>
+
+                <!-- Cabang 3 -->
+                <tr>
+                    <td>Cabang Martapura</td>
+                    <td>Jl. Menteri Empat, Martapura, Kalimantan Selatan</td>
+                    <td>Senin – Minggu, 09.00 – 18.00 WITA</td>
+                    <td>(0511) 478-9012</td>
+                </tr>
+
+                <!-- Baris informasi tambahan menggunakan colspan="4" -->
+                <tr>
+                    <td colspan="4"><strong><em>Catatan:</strong> Hari libur nasional tutup atau buka dengan perjanjian (hubungi kontak cabang).</em></td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+            </form>
+        </section>
+        <section>
+            <h2 class="judul-bagian">Kritik &amp; Saran</h2>
+            <form class="form-pesan" action="#" method="post">
+                <div>
+                    <label for="nama">Nama Lengkap</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">Alamat Email</label><br>
+                    <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="kategori">Kategori</label><br>
+                    <select id="kategori" name="kategori" required>
+                        <option value="" disabled selected>-- Pilih Kategori --</option>
+                        <option value="produk">Kualitas Produk Anyaman</option>
+                        <option value="pelayanan">Pelayanan &amp; Pemesanan</option>
+                        <option value="pengiriman">Pengiriman &amp; Pengemasan</option>
+                        <option value="website">Tampilan &amp; Informasi Website</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <fieldset>
+                    <legend>Penilaian (1 - 5)</legend>
+                    <input type="radio" id="nilai-1" name="penilaian" value="1" required>
+                    <label for="nilai-1">1</label>
+
+                    <input type="radio" id="nilai-2" name="penilaian" value="2">
+                    <label for="nilai-2">2</label>
+
+                    <input type="radio" id="nilai-3" name="penilaian" value="3">
+                    <label for="nilai-3">3</label>
+
+                    <input type="radio" id="nilai-4" name="penilaian" value="4">
+                    <label for="nilai-4">4</label>
+
+                    <input type="radio" id="nilai-5" name="penilaian" value="5">
+                    <label for="nilai-5">5</label>
+                </fieldset>
+
+                <br>
+
+                <div>
+                    <label for="saran">Kritik atau Saran</label><br>
+                    <textarea id="saran" name="saran" rows="4" cols="40" placeholder="Tuliskan masukan Anda untuk Anyaman Khas Banjarbaru..." required></textarea>
+                </div>
+
+                <br>
+
+                <div>
+                    <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju">
+                    <label for="persetujuan">Saya bersedia dihubungi kembali melalui email terkait kritik dan saran ini.</label>
+                </div>
+
+                <br>
+
+                <button type="submit">Kirim Masukan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Jl. Adhyaksa NO. 2, Banjarmasin &middot; <a href="https://wa.me/6281234567890" target="_blank">WhatsApp: 0822-5074-6645</a> </p>
+        <p>&copy; 2026 Anyaman Khas Banjarbaru, Kalsel</p>
+    </footer>
+    <button id="btnKeAtas" class="btn-ke-atas" title="Kembali ke atas">&uarr; Ke Atas</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

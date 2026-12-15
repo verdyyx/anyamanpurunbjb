@@ -1,0 +1,965 @@
+/* ===== 1. Reset & Variabel Warna ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --utama: #2e7d32;
+    --aksen: #a5d6a7;
+    --latar: #fff8e1;
+    --teks: #1b2e1e;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--latar);
+    color: var(--teks);
+    line-height: 1.6;
+}
+
+/* ===== 2. Navbar (Flexbox) ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background-color: var(--utama);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--aksen);
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.menu a:hover,
+.menu a.aktif {
+    background-color: var(--aksen);
+    color: var(--teks);
+}
+
+/* ===== 3. Hero ====*/
+.hero {
+    text-align: center;
+    padding: 80px 8%;
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(33, 160, 114, 0.35)),
+                url("../img/Banner_anyam.jpg") center / cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.tombol {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: var(--aksen);
+    color: var(--teks);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.tombol:hover {
+    background-color: white;
+}
+
+/* ====== 4. Kontainer dan Judul ====== */
+.kontainer {
+    padding: 40px 8%;
+}
+
+.judul-bagian{
+    text-align: center;
+    margin: 24px 0;
+    color: var(--utama);
+}
+
+/* ===== 5. Kartu produk (flexbox + Box model) ====== */
+.daftar-kartu {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.kartu {
+    width: 280px;
+    background-color: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform .2s;
+}
+
+.kartu:hover {
+    transform: translateY(-6px);
+}
+
+.kartu img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.harga {
+    font-weight: bold;
+    color: var(--utama);
+    font-size: 20px;
+}
+
+.keunggulan {
+    max-width: 600px;
+    margin: 0auto;
+    padding-left: 20px;
+}
+
+/* ======= 8. Footer ====== */
+.footer {
+    text-align: center;
+    padding: 24px;
+    background-color: var(--teks);
+    color: white;
+    margin-top: 40px;
+}
+
+/* ===== 6. Tabel produk ===== */
+.tabel-produk {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.tabel-produk th {
+  background-color: var(--utama);
+  color: white;
+  padding: 12px;
+}
+
+.tabel-produk td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.tabel-produk tbody tr:nth-child(even) {
+  background-color: #fff3e0;
+}
+
+/* ===== Slider / Scroll Horizontal Tabel Produk ===== */
+.tabel-produk {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+}
+
+.tabel-produk table {
+    width: 100%;
+    min-width: 680px; /* Menjaga kolom tetap lega saat digeser di HP */
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+/* Opsional: scrollbar hijau selaras tema */
+.tabel-produk::-webkit-scrollbar {
+    height: 8px;
+}
+
+.tabel-produk::-webkit-scrollbar-track {
+    background-color: #e8f5e9;
+    border-radius: 8px;
+}
+
+.tabel-produk::-webkit-scrollbar-thumb {
+    background-color: var(--aksen);
+    border-radius: 8px;
+}
+
+.tabel-produk::-webkit-scrollbar-thumb:hover {
+    background-color: var(--utama);
+}
+
+/* ===== 7. Formulir ===== */
+.form-pesan {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.form-pesan fieldset {
+  border: 1px solid #ffe0b2;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.form-pesan input[type="text"],
+.form-pesan input[type="tel"],
+.form-pesan input[type="number"],
+.form-pesan input[type="date"],
+.form-pesan select,
+.form-pesan textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.form-pesan button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--utama);
+  color: white;
+  cursor: pointer;
+}
+
+/*=== 8. Keunggulan ==== */
+.keunggulan {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.keunggulan li {
+    background-color: #ffffff;
+    border-left: 4px solid var(--utama);
+    border-radius: 6px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, border-left-color 0.2s;
+}
+
+.keunggulan li:hover {
+    transform: translateX(4px);
+    border-left-color: var(--aksen);
+}
+
+.keunggulan strong {
+    color: var(--utama);
+}
+
+/* ===== 9. Visi & Misi ===== */
+.visi-misi {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.kotak-vm {
+    flex: 1;
+    min-width: 280px;
+    max-width: 480px;
+    background-color: #ffffff;
+    border-top: 5px solid var(--utama);
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.kotak-vm h3 {
+    color: var(--utama);
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.kotak-vm p {
+    margin-bottom: 8px;
+}
+
+.kotak-vm ul {
+    padding-left: 20px;
+}
+
+.kotak-vm li {
+    margin-bottom: 8px;
+}
+
+/* ===== 10. Tim Kami (Flexbox) ===== */
+.tim-kami {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.kartu-tim {
+    width: 240px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--utama);
+    padding: 20px 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.kartu-tim:hover {
+    transform: translateY(-6px);
+}
+
+.kartu-tim img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--aksen);
+    margin-bottom: 12px;
+}
+
+.kartu-tim h3 {
+    color: var(--utama);
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.kartu-tim .peran {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--teks);
+    opacity: 0.8;
+    margin-bottom: 8px;
+}
+
+.kartu-tim p:last-child {
+    font-size: 14px;
+}
+
+.daftar-kartu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.kartu {
+    width: auto;
+}
+
+/* ===== 11. Sejarah Anyaman Purun ===== */
+.sejarah-anyaman {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+    margin-top: 20px;
+}
+
+.sejarah-teks {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    border-left: 5px solid var(--utama);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sejarah-teks p {
+    margin-bottom: 16px;
+    text-indent: 24px; /* Indentasi di awal paragraf agar klasik */
+    text-align: justify; /* Teks rata kiri-kanan */
+}
+
+.sejarah-teks p:last-child {
+    margin-bottom: 0;
+}
+
+.sejarah-foto {
+    text-align: center;
+}
+
+.sejarah-foto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px
+}
+
+.sejarah-foto figcaption {
+    font-size: 14px;
+    color: var(--utama);
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* ===== 12. Galeri Anyaman (Grid Modern) ===== */
+.galeri-anyaman {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.item-galeri {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item-galeri:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.item-galeri img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Memastikan gambar proporsional di dalam kotak */
+    border-radius: 12px;
+    transition: transform 0.5s;
+}
+
+.item-galeri:hover img {
+    transform: scale(1.1); /* Efek zoom-in halus */
+}
+
+.overlay-galeri {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(to top, rgba(46, 125, 50, 0.9), rgba(0, 0, 0, 0));
+    color: #ffffff;
+    opacity: 0;
+    transition: opacity 0.3s;
+    border-radius: 0 0 12px 12px;
+}
+
+.item-galeri:hover .overlay-galeri {
+    opacity: 1;
+}
+
+.overlay-galeri h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.overlay-galeri p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* ===== 13. 5 Aturan css baru ===== */
+/* 1. Efek :focus pada input, select, dan textarea di form */
+.form-pesan input:focus,
+.form-pesan select:focus,
+.form-pesan textarea:focus {
+    outline: none;
+    border-color: var(--utama);
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+}
+
+/* 2. Gaya caption tabel agar serasi dengan tema */
+.tabel-produk caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    color: var(--utama);
+    margin-bottom: 10px;
+}
+
+/* 3. Efek hover baris tabel agar mudah dipindai */
+.tabel-produk tbody tr:hover {
+    background-color: #e8f5e9;
+}
+
+/* 4. Gaya butir list di dalam .keunggulan */
+.keunggulan li {
+    margin-bottom: 8px;
+}
+
+/* 5. Hover tombol submit pada form */
+.form-pesan button:hover {
+    background-color: #1b5e20;
+}
+
+/* ===== 14. Tambahkan Untuk Javascript ==== */
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.total {
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--utama);
+    }
+
+.error {
+        color: #c62828;
+    }
+
+.ringkasan {
+    display: none;
+    max-width: 600px;
+    margin: 24px auto 0;
+    padding: 20px;
+    background-color: #e8f5e9;
+    border-left: 6px solid #43a047;
+    border-radius: 8px;
+}
+
+.rincian-total {
+    font-size: 14px;
+    color: var(--teks);
+    margin-top: -8px;
+    margin-bottom: 12px;
+}
+
+/* ===== Layar Lebar (>= 1200px): 4 Kolom Kartu ===== */
+@media (min-width: 1200px) {
+    .tim-kami {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        justify-items: center;
+    }
+
+    .tim-kami .kartu-tim {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .galeri-anyaman {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+
+/* ===== 15. Responsive: tablet (<===900px> ===== */
+@media (max-width: 900px) {
+    .daftar-kartu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero h1{
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sejarah-anyaman {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sejarah-teks {
+        padding: 18px;
+    }
+
+    .sejarah-teks p {
+        text-align: left;
+        text-indent: 16px;
+    }
+}
+
+/* ==== 16. Responsive: ponsel (<=600px) === */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .hamburger {
+        display: block;
+    }
+
+    .total {
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--utama);
+    }
+
+    .error {
+        color: #c62828;
+    }
+
+    .ringkasan {
+        display: none;
+        max-width: 600px;
+        margin: 24px auto 0;
+        padding: 20px;
+        background-color: #e8f5e9;
+        border-left: 6px solid #43a047;
+        border-radius: 8px;
+    }
+    nav {
+        width: 100%;
+    }
+    .menu {
+        display: none;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 12px;
+    }
+    .menu.tampil {
+        display: flex;
+    }
+    .daftar-kartu{
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        padding: 48px 6%;
+    }
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+
+/* ===== Kontak Anyam ===== */
+.kontak-anyam {
+    max-width: 680px;
+    margin: 20px auto;
+    padding: 24px 28px;
+    background-color: #ffffff;
+    border-left: 5px solid var(--utama);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.kontak-anyam h2,
+.kontak-anyam h3 {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--utama);
+    margin-bottom: 14px;
+}
+
+.kontak-anyam p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+    color: var(--teks);
+}
+
+.kontak-anyam p:last-child {
+    margin-bottom: 0;
+}
+
+.kontak-anyam a {
+    color: var(--utama);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px dashed var(--aksen);
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.kontak-anyam a:hover {
+    color: var(--aksen);
+    border-bottom-style: solid;
+}
+
+/* ===== Tombol Kembali Ke Atas ===== */
+.btn-ke-atas {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    display: none; /* Tersembunyi di awal */
+    background-color: var(--utama);
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-ke-atas:hover {
+    background-color: var(--aksen);
+    transform: translateY(-2px);
+}
+
+/* ===== Navbar Kapsul Liquid Glass Glossy ===== */
+.navbar {
+    position: sticky;
+    top: 14px;
+    z-index: 1000;
+    max-width: 1120px;
+    width: calc(100% - 32px);
+    margin: 14px auto 0;
+    padding: 10px 22px;
+    border-radius: 999px;
+
+    /* Efek liquid glass bernuansa hijau */
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.42) 0%,
+            rgba(255, 255, 255, 0.08) 48%,
+            rgba(46, 125, 50, 0.14) 100%
+        ),
+        rgba(232, 245, 233, 0.62);
+    backdrop-filter: blur(16px) saturate(165%);
+    -webkit-backdrop-filter: blur(16px) saturate(165%);
+
+    /* Pinggiran kaca & kedalaman glossy */
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow:
+        0 10px 28px rgba(27, 94, 32, 0.14),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 6px rgba(46, 125, 50, 0.12);
+
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+/* Kilau kaca halus di bagian atas kapsul */
+.navbar::before {
+    content: "";
+    position: absolute;
+    inset: 2px 14px auto 14px;
+    height: 45%;
+    border-radius: 999px;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.55) 0%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    pointer-events: none;
+}
+
+/* Tautan & tombol menu di dalam kapsul */
+.navbar a {
+    position: relative;
+    z-index: 1;
+    color: var(--teks);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.aktif {
+    background-color: rgba(46, 125, 50, 0.14);
+    color: var(--utama);
+}
+
+/* Penyesuaian di layar HP agar kapsul tetap pas */
+@media (max-width: 768px) {
+    .navbar {
+        top: 10px;
+        width: calc(100% - 20px);
+        margin-top: 10px;
+        padding: 10px 16px;
+        border-radius: 28px;
+    }
+}
+
+/* ===== Variabel Warna Light & Dark Mode ===== */
+:root {
+    --utama: #2e7d32;
+    --aksen: #4caf50;
+    --latar: #fffdf5;
+    --kartu: #ffffff;
+    --teks: #1b2e1e;
+    --teks-sekunder: #4a5d4e;
+    --border-halus: #e0e0e0;
+    --baris-genap: #fff3e0;
+    --glass-bg: rgba(232, 245, 233, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.72);
+}
+
+[data-theme="dark"] {
+    --utama: #66bb6a;
+    --aksen: #81c784;
+    --latar: #101912;
+    --kartu: #18241b;
+    --teks: #95ea9c;
+    --teks-sekunder: #a5c0aa;
+    --border-halus: #2a3d2e;
+    --baris-genap: #1f2e23;
+    --glass-bg: rgba(20, 34, 24, 0.72);
+    --glass-border: rgba(129, 199, 132, 0.28);
+}
+
+/* Transisi halus saat ganti tema */
+body, .navbar, .tabel-produk, .kontak-anyam, .kartu-tim, .form-pesan {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+    background-color: var(--latar);
+    color: var(--teks);
+}
+
+/* Penyesuaian komponen kartu & tabel agar mengikuti variabel tema */
+.tabel-produk,
+.tabel-produk table,
+.kontak-anyam,
+.kartu-tim,
+.sejarah-teks,
+.form-pesan {
+    background-color: var(--kartu);
+    color: var(--teks);
+}
+
+.tabel-produk td {
+    border-bottom-color: var(--border-halus);
+}
+
+.tabel-produk tbody tr:nth-child(even) {
+    background-color: var(--baris-genap);
+}
+
+[data-theme="dark"] .ringkasan {
+    background-color: #1b3322;
+    color: var(--teks);
+}
+
+/* Penyesuaian Navbar Liquid Glass untuk Light & Dark */
+.navbar {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.25) 0%,
+            rgba(255, 255, 255, 0.04) 48%,
+            rgba(46, 125, 50, 0.14) 100%
+        ),
+        var(--glass-bg);
+    border: 1px solid var(--glass-border);
+}
+
+/* Tombol Toggle Tema */
+.nav-aksi {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    z-index: 2;
+}
+
+.btn-tema {
+    background: rgba(46, 125, 50, 0.15);
+    color: var(--utama);
+    border: 1px solid var(--glass-border);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-tema:hover {
+    background: rgba(46, 125, 50, 0.28);
+    transform: rotate(15deg);
+}
+
+/* ===== Tata Letak Navbar Desktop & HP ===== */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nav-kanan {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.nav-kanan .menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--utama);
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+}
+
+/* ===== Responsif HP (<= 768px) ===== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    /* Tombol tema tampil sebelum hamburger di kanan atas */
+    .nav-kanan {
+        display: contents; /* Memisahkan .menu dan .btn-tema di HP */
+    }
+
+    .btn-tema {
+        order: 2;
+        margin-left: auto;
+    }
+
+    .hamburger {
+        display: block;
+        order: 3;
+    }
+
+    .nav-kanan .menu {
+        display: none;
+        order: 4;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 10px;
+        margin-top: 8px;
+        border-top: 1px solid var(--glass-border);
+        gap: 4px;
+    }
+
+    .nav-kanan .menu.tampil {
+        display: flex;
+    }
+}
